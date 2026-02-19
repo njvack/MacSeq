@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		4CCFCBDC2F46D2A200A530AE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4CCFCBC62F46D2A000A530AE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4CCFCBCD2F46D2A000A530AE;
+			remoteInfo = MacSeq;
+		};
+		4CCFCBE62F46D2A200A530AE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4CCFCBC62F46D2A000A530AE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4CCFCBCD2F46D2A000A530AE;
+			remoteInfo = MacSeq;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4CCFCBCE2F46D2A000A530AE /* MacSeq.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacSeq.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CCFCBDB2F46D2A200A530AE /* MacSeqTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MacSeqTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CCFCBE52F46D2A200A530AE /* MacSeqUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MacSeqUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4CCFCBD02F46D2A000A530AE /* MacSeq */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacSeq;
+			sourceTree = "<group>";
+		};
+		4CCFCBDE2F46D2A200A530AE /* MacSeqTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacSeqTests;
+			sourceTree = "<group>";
+		};
+		4CCFCBE82F46D2A200A530AE /* MacSeqUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MacSeqUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4CCFCBCB2F46D2A000A530AE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CCFCBD82F46D2A200A530AE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CCFCBE22F46D2A200A530AE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4CCFCBC52F46D2A000A530AE = {
+			isa = PBXGroup;
+			children = (
+				4CCFCBD02F46D2A000A530AE /* MacSeq */,
+				4CCFCBDE2F46D2A200A530AE /* MacSeqTests */,
+				4CCFCBE82F46D2A200A530AE /* MacSeqUITests */,
+				4CCFCBCF2F46D2A000A530AE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4CCFCBCF2F46D2A000A530AE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4CCFCBCE2F46D2A000A530AE /* MacSeq.app */,
+				4CCFCBDB2F46D2A200A530AE /* MacSeqTests.xctest */,
+				4CCFCBE52F46D2A200A530AE /* MacSeqUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4CCFCBCD2F46D2A000A530AE /* MacSeq */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CCFCBEF2F46D2A200A530AE /* Build configuration list for PBXNativeTarget "MacSeq" */;
+			buildPhases = (
+				4CCFCBCA2F46D2A000A530AE /* Sources */,
+				4CCFCBCB2F46D2A000A530AE /* Frameworks */,
+				4CCFCBCC2F46D2A000A530AE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4CCFCBD02F46D2A000A530AE /* MacSeq */,
+			);
+			name = MacSeq;
+			packageProductDependencies = (
+			);
+			productName = MacSeq;
+			productReference = 4CCFCBCE2F46D2A000A530AE /* MacSeq.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4CCFCBDA2F46D2A200A530AE /* MacSeqTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CCFCBF22F46D2A200A530AE /* Build configuration list for PBXNativeTarget "MacSeqTests" */;
+			buildPhases = (
+				4CCFCBD72F46D2A200A530AE /* Sources */,
+				4CCFCBD82F46D2A200A530AE /* Frameworks */,
+				4CCFCBD92F46D2A200A530AE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4CCFCBDD2F46D2A200A530AE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4CCFCBDE2F46D2A200A530AE /* MacSeqTests */,
+			);
+			name = MacSeqTests;
+			packageProductDependencies = (
+			);
+			productName = MacSeqTests;
+			productReference = 4CCFCBDB2F46D2A200A530AE /* MacSeqTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4CCFCBE42F46D2A200A530AE /* MacSeqUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CCFCBF52F46D2A200A530AE /* Build configuration list for PBXNativeTarget "MacSeqUITests" */;
+			buildPhases = (
+				4CCFCBE12F46D2A200A530AE /* Sources */,
+				4CCFCBE22F46D2A200A530AE /* Frameworks */,
+				4CCFCBE32F46D2A200A530AE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4CCFCBE72F46D2A200A530AE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4CCFCBE82F46D2A200A530AE /* MacSeqUITests */,
+			);
+			name = MacSeqUITests;
+			packageProductDependencies = (
+			);
+			productName = MacSeqUITests;
+			productReference = 4CCFCBE52F46D2A200A530AE /* MacSeqUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4CCFCBC62F46D2A000A530AE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					4CCFCBCD2F46D2A000A530AE = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					4CCFCBDA2F46D2A200A530AE = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 4CCFCBCD2F46D2A000A530AE;
+					};
+					4CCFCBE42F46D2A200A530AE = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 4CCFCBCD2F46D2A000A530AE;
+					};
+				};
+			};
+			buildConfigurationList = 4CCFCBC92F46D2A000A530AE /* Build configuration list for PBXProject "MacSeq" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4CCFCBC52F46D2A000A530AE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4CCFCBCF2F46D2A000A530AE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4CCFCBCD2F46D2A000A530AE /* MacSeq */,
+				4CCFCBDA2F46D2A200A530AE /* MacSeqTests */,
+				4CCFCBE42F46D2A200A530AE /* MacSeqUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4CCFCBCC2F46D2A000A530AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CCFCBD92F46D2A200A530AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CCFCBE32F46D2A200A530AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4CCFCBCA2F46D2A000A530AE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CCFCBD72F46D2A200A530AE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CCFCBE12F46D2A200A530AE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4CCFCBDD2F46D2A200A530AE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4CCFCBCD2F46D2A000A530AE /* MacSeq */;
+			targetProxy = 4CCFCBDC2F46D2A200A530AE /* PBXContainerItemProxy */;
+		};
+		4CCFCBE72F46D2A200A530AE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4CCFCBCD2F46D2A000A530AE /* MacSeq */;
+			targetProxy = 4CCFCBE62F46D2A200A530AE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4CCFCBED2F46D2A200A530AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4CCFCBEE2F46D2A200A530AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		4CCFCBF02F46D2A200A530AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeq;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4CCFCBF12F46D2A200A530AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeq;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4CCFCBF32F46D2A200A530AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeqTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacSeq.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MacSeq";
+			};
+			name = Debug;
+		};
+		4CCFCBF42F46D2A200A530AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeqTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacSeq.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MacSeq";
+			};
+			name = Release;
+		};
+		4CCFCBF62F46D2A200A530AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeqUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = MacSeq;
+			};
+			name = Debug;
+		};
+		4CCFCBF72F46D2A200A530AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeqUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = MacSeq;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4CCFCBC92F46D2A000A530AE /* Build configuration list for PBXProject "MacSeq" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CCFCBED2F46D2A200A530AE /* Debug */,
+				4CCFCBEE2F46D2A200A530AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4CCFCBEF2F46D2A200A530AE /* Build configuration list for PBXNativeTarget "MacSeq" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CCFCBF02F46D2A200A530AE /* Debug */,
+				4CCFCBF12F46D2A200A530AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4CCFCBF22F46D2A200A530AE /* Build configuration list for PBXNativeTarget "MacSeqTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CCFCBF32F46D2A200A530AE /* Debug */,
+				4CCFCBF42F46D2A200A530AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4CCFCBF52F46D2A200A530AE /* Build configuration list for PBXNativeTarget "MacSeqUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CCFCBF62F46D2A200A530AE /* Debug */,
+				4CCFCBF72F46D2A200A530AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4CCFCBC62F46D2A000A530AE /* Project object */;
+}
