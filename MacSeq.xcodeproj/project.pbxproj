@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4C5B2EAF2F46D6F00030A4FF /* SwiftModCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4C5B2EAE2F46D6F00030A4FF /* SwiftModCore */; };
+		4C5B2EB12F46D6F00030A4FF /* SwiftModEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 4C5B2EB02F46D6F00030A4FF /* SwiftModEngine */; };
+		4C5B2EB32F46D6F00030A4FF /* SwiftModFormats in Frameworks */ = {isa = PBXBuildFile; productRef = 4C5B2EB22F46D6F00030A4FF /* SwiftModFormats */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4CCFCBDC2F46D2A200A530AE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +58,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4C5B2EAF2F46D6F00030A4FF /* SwiftModCore in Frameworks */,
+				4C5B2EB12F46D6F00030A4FF /* SwiftModEngine in Frameworks */,
+				4C5B2EB32F46D6F00030A4FF /* SwiftModFormats in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +121,9 @@
 			);
 			name = MacSeq;
 			packageProductDependencies = (
+				4C5B2EAE2F46D6F00030A4FF /* SwiftModCore */,
+				4C5B2EB02F46D6F00030A4FF /* SwiftModEngine */,
+				4C5B2EB22F46D6F00030A4FF /* SwiftModFormats */,
 			);
 			productName = MacSeq;
 			productReference = 4CCFCBCE2F46D2A000A530AE /* MacSeq.app */;
@@ -195,6 +207,9 @@
 			);
 			mainGroup = 4CCFCBC52F46D2A000A530AE;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4C5B2EAD2F46D6F00030A4FF /* XCLocalSwiftPackageReference "../SwiftMod" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4CCFCBCF2F46D2A000A530AE /* Products */;
 			projectDirPath = "";
@@ -329,6 +344,7 @@
 				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
 			};
 			name = Debug;
 		};
@@ -384,6 +400,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
 			};
 			name = Release;
 		};
@@ -409,11 +426,11 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
@@ -439,11 +456,11 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Release;
 		};
@@ -459,10 +476,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeqTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacSeq.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MacSeq";
 			};
 			name = Debug;
@@ -479,10 +496,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeqTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacSeq.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MacSeq";
 			};
 			name = Release;
@@ -497,10 +514,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeqUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TEST_TARGET_NAME = MacSeq;
 			};
 			name = Debug;
@@ -515,10 +532,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = net.freshforever.MacSeqUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = NO;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TEST_TARGET_NAME = MacSeq;
 			};
 			name = Release;
@@ -563,6 +580,31 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4C5B2EAD2F46D6F00030A4FF /* XCLocalSwiftPackageReference "../SwiftMod" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../SwiftMod;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4C5B2EAE2F46D6F00030A4FF /* SwiftModCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C5B2EAD2F46D6F00030A4FF /* XCLocalSwiftPackageReference "../SwiftMod" */;
+			productName = SwiftModCore;
+		};
+		4C5B2EB02F46D6F00030A4FF /* SwiftModEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C5B2EAD2F46D6F00030A4FF /* XCLocalSwiftPackageReference "../SwiftMod" */;
+			productName = SwiftModEngine;
+		};
+		4C5B2EB22F46D6F00030A4FF /* SwiftModFormats */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C5B2EAD2F46D6F00030A4FF /* XCLocalSwiftPackageReference "../SwiftMod" */;
+			productName = SwiftModFormats;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4CCFCBC62F46D2A000A530AE /* Project object */;
 }

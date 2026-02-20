@@ -1,10 +1,3 @@
-//
-//  MacSeqApp.swift
-//  MacSeq
-//
-//  Created by Nathan Vack on 2/18/26.
-//
-
 import SwiftUI
 
 @main
@@ -12,6 +5,10 @@ struct MacSeqApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+        }
+        .commands {
+            // No "New" command — this is a player, not a document editor
+            CommandGroup(replacing: .newItem) {}
         }
     }
 }
